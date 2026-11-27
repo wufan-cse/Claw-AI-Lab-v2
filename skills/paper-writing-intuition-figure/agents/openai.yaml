@@ -1,0 +1,7 @@
+interface:
+  display_name: "Paper Intuition Figure"
+  short_description: "Draw intro mechanism intuition figures"
+  default_prompt: "Use $paper-writing-intuition-figure to create an Introduction-level figure explaining why the proposed method should work."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Idea Explorer"
+  short_description: "Probe ideas before full experiments"
+  default_prompt: "Use $research-idea-explorer to probe whether this research idea has enough mechanism evidence before full experiments."

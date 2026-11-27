@@ -1,0 +1,6 @@
+interface:
+  display_name: "Research Formulation Reframer"
+  short_description: "Find minimal research reformulations"
+  default_prompt: "Use $research-formulation-reframer to analyze a seed method, identify its formulation mismatch, and hand off a minimal reformulation."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Training Feasibility Planner"
+  short_description: "Plan training cost and evidence gates"
+  default_prompt: "Use $research-training-feasibility-planner to decide whether a training-heavy research idea is worth the compute and what minimal training evidence is required."

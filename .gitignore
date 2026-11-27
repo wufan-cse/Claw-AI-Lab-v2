@@ -1,0 +1,64 @@
+# Runtime
+logs/
+.pids/
+.runtime_ports
+backend/state/
+backend/state-*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.eggs/
+.eggs/
+dist/
+build/
+*.whl
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+*.key
+
+# Local task config overrides with secrets or machine-specific paths
+configs/*.local.yaml
+configs/*.local.yml
+configs/*.private.yaml
+configs/*.private.yml
+
+# Archives and large local assets
+*.zip
+*.tar.gz
+codebases/
+datasets/
+checkpoints/
+projects/
+shared_results/
+run_logs/
+hf_cache/
+.cache/
+
+
+pretrained_weights/
+backup/
+cache/
+.env

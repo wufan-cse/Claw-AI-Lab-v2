@@ -1,0 +1,174 @@
+% CVPR 2026 Paper Template; see https://github.com/cvpr-org/author-kit
+
+\documentclass[10pt,twocolumn,letterpaper]{article}
+
+%%%%%%%%% PAPER TYPE  - PLEASE UPDATE FOR FINAL VERSION
+% \usepackage{cvpr}              % To produce the CAMERA-READY version
+% \usepackage[review]{cvpr}      % To produce the REVIEW version
+\usepackage[pagenumbers]{cvpr} % To force page numbers, e.g. for an arXiv version
+
+% Import additional packages in the preamble file, before hyperref
+\input{preamble}
+
+% It is strongly recommended to use hyperref, especially for the review version.
+% hyperref with option pagebackref eases the reviewers' job.
+% Please disable hyperref *only* if you encounter grave issues, 
+% e.g. with the file validation for the camera-ready version.
+%
+% If you comment hyperref and then uncomment it, you should delete *.aux before re-running LaTeX.
+% (Or just hit 'q' on the first LaTeX run, let it finish, and you should be clear).
+\definecolor{cvprblue}{rgb}{0.21,0.49,0.74}
+\usepackage[pagebackref,breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
+
+
+%%%%%%%%% CUSTOMIZED
+\usepackage{bm}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+
+\usepackage{multirow}
+\usepackage{multicol}
+
+\usepackage{adjustbox}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{tabularx}
+
+\IfFileExists{algorithm.sty}{\usepackage{algorithm}}{}
+\IfFileExists{algorithmicx.sty}{\usepackage{algorithmicx}}{}
+\IfFileExists{algpseudocode.sty}{\usepackage[noend]{algpseudocode}}{}
+\IfFileExists{bbding.sty}{\usepackage{bbding}}{}
+
+\usepackage{pifont}
+\usepackage{mathtools}
+\usepackage{thmtools}
+\usepackage{thm-restate}
+
+\newcommand{\methodname}{PhyCustom}
+\newcommand{\task}{physical customization}
+
+\usepackage[capitalize]{cleveref}
+\Crefname{section}{Sec.}{Secs.}
+\Crefname{section}{Section}{Sections}
+\Crefname{table}{Table}{Tables}
+\Crefname{table}{Tab.}{Tabs.}
+
+%\newcommand{\tro}[1]{{\color{blue}{#1}}}
+\newcommand{\tro}[1]{{\color{black}{#1}}}
+\newcommand{\ab}[1]{{\color{black}{#1}}}
+
+\newcommand{\re}[1]{{\color{blue}{#1}}}
+\newcommand{\od}[1]{{\color{black}{#1}}}
+\newcommand{\kc}[1]{{\color{purple}{#1}}}
+\newcommand{\wu}[1]{{\color{purple}{#1}}}
+
+\newcommand{\bB}{\mathbf{b}}
+\newcommand{\cB}{\mathbf{c}}
+\newcommand{\eB}{\mathbf{e}}
+\newcommand{\pB}{\mathbf{p}}
+\newcommand{\xB}{\mathbf{x}}
+\newcommand{\yB}{\mathbf{y}}
+\newcommand{\zB}{\mathbf{z}}
+\newcommand{\WB}{\bm{W}}
+
+\newcommand{\Acal}{\mathcal{A}}
+\newcommand{\Bcal}{\mathcal{B}}
+\newcommand{\Ccal}{\mathcal{C}}
+\newcommand{\Dcal}{\mathcal{D}}
+\newcommand{\Ecal}{\mathcal{E}}
+\newcommand{\Fcal}{\mathcal{F}}
+\newcommand{\Hcal}{\mathcal{H}}
+\newcommand{\Lcal}{\mathcal{L}}
+\newcommand{\Ncal}{\mathcal{N}}
+\newcommand{\Ocal}{\mathcal{O}}
+\newcommand{\Pcal}{\mathcal{P}}
+\newcommand{\Rcal}{\mathcal{R}}
+\newcommand{\Scal}{\mathcal{S}}
+\newcommand{\Tcal}{\mathcal{T}}
+\newcommand{\Ucal}{\mathcal{U}}
+\newcommand{\Xcal}{\mathcal{X}}
+\newcommand{\Ycal}{\mathcal{Y}}
+\newcommand{\Zcal}{\mathcal{Z}}
+\newcommand{\Ebb}{\mathbb{E}}
+\newcommand{\Rbb}{\mathbb{R}}
+\newcommand{\Vbb}{\mathbb{V}}
+
+
+%%%%%%%%% PAPER ID  - PLEASE UPDATE
+\def\paperID{*****} % *** Enter the Paper ID here
+\def\confName{CVPR}
+\def\confYear{2026}
+
+%%%%%%%%% TITLE - PLEASE UPDATE
+\title{TODO}
+
+%%%%%%%%% AUTHORS - PLEASE UPDATE
+\author{PercenaAI\\
+{\tt\small percena.ai@gmail.com}\\
+{\small \textcolor{magenta}{\texttt{https://github.com/PercenaAI/TODO}}}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+    TODO
+\end{abstract}
+
+\section{Introduction}
+TODO
+
+\section{Related Works}
+
+\subsection{TODO1}
+
+\subsection{TODO2}
+
+\subsection{TODO3}
+
+\section{Methodology}
+
+\section{Experiments}
+
+\paragraph{Implementation details.}
+
+\paragraph{Datasets.}
+
+\paragraph{Baselines.}
+
+\paragraph{Metric.}
+
+\subsection{Comparison with Existing Methods}
+
+\paragraph{Quantitative results.}
+
+\paragraph{Qualitative results.}
+
+\subsection{Ablation Studies}
+
+\subsection{Further Analysis}
+
+\subsection{Applications and Limitations}
+
+
+\section{Conclusion}
+
+
+\clearpage
+{
+    \small
+    \bibliographystyle{ieeenat_fullname}
+    \bibliography{main}
+}
+
+% WARNING: do not forget to delete the supplementary pages from your submission 
+% \input{sec/X_suppl}
+
+\clearpage
+
+\appendix
+
+\section{TODO}
+
+\end{document}

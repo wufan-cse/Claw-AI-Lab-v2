@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Writing Table"
+  short_description: "Design traceable, readable academic result tables"
+  default_prompt: "Design clear, traceable paper tables from verified results, keeping one reader question per table and separating main comparisons, ablations, robustness, diagnostics, and efficiency."
